@@ -5,5 +5,5 @@ This will be the main place for documentation regarding what is available, what 
 # Quick Navigation
 ## GTR Streamdeck Icon Documentation
 * Icons Available - **COMING SOON**
-* How to Request New Icon
-* How to Contribute An Icon
+* [How to Request New Icon](https://github.com/GeekTekRob/GTR_Streamdeck_Icons/wiki/How-To:-Request-a-New-Icon)
+* [How to Contribute An Icon](https://github.com/GeekTekRob/GTR_Streamdeck_Icons/wiki/How-To:-Contribute)
